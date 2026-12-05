@@ -1,0 +1,93 @@
+body {
+    margin: 1 200px auto;
+    background-color:beige;
+    justify-content: center;
+}
+.ul {
+    display:flex;
+    justify-content:flex-end;
+    gap:50px;
+    background-color: rgb(210, 130, 190);
+    padding:20px;
+    margin-bottom: 10px;
+}
+.ul2{
+    display:flex;
+    justify-content: flex-start;
+    gap:50px;
+    background-color: rgb(210, 130, 190);
+    padding:10px;
+    margin-bottom: 10px;
+
+}
+a{
+    text-decoration:none;
+    color: rgb(254, 254, 254);
+}
+li{
+    text-decoration: none;
+    list-style-type: none;    
+}
+a:hover{
+    text-decoration:none;
+    color: rgb(255, 0, 72);
+    transition: 0.4s ease;
+}
+.tarjes{
+    display:flex;
+    flex:wrap;
+    position:relative;
+    gap: 10px;
+    justify-content:center;
+    padding:160px 200px;
+    width:78%;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: hotpink;
+    color: white;
+    border-radius: 20px;
+}
+
+.tarjes2{
+    display:inline-flex;
+    flex:wrap;
+    position:absolute;
+    top:450px;
+    gap:5px;
+    top: 50.7%;
+    left: 20%;
+    justify-content: center;
+    align-items: center;
+    padding:20px;
+    border-radius:60px;
+    background-color: rgb(183, 121, 242);
+}
+.button:hover{
+    transition: 0.4s ease;
+    color: red;
+    background-color: lightblue;
+}
+.button {
+    gap:10px;
+    justify-content: space-around;
+    text-align: center;
+    margin:40px;
+    border-radius: 20px;
+    border:none;
+    padding: 50px ;
+    background-color: rgb(246, 136, 191);
+    cursor:pointer;
+}
+.fila-botones {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 30px;           
+}
+
+@media (min-width: 768px) {
+  .tarjes {
+    display: inline-flex;
+    gap: 20px;
+  }
+}
